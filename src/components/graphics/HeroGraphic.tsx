@@ -42,11 +42,9 @@ export default function HeroGraphic({ className, ...props }: SVGProps<SVGSVGElem
           key={`ring-${i}`}
           cx="100"
           cy="100"
-          r_base={80 + i * 8}
           fill="none"
           stroke={`hsl(var(--${i % 2 === 0 ? 'primary' : 'accent'}))`}
           strokeWidth="1.5"
-          opacity_base={0.3 - i * 0.04}
         >
           <animate attributeName="r" dur={`${6 + i}s`} values={`${80 + i * 8}px; ${85 + i * 10}px; ${80 + i * 8}px`} repeatCount="indefinite" />
           <animate attributeName="opacity" dur={`${5 + i}s`} values={`${0.3 - i * 0.04}; ${0.5 - i * 0.04}; ${0.3 - i * 0.04}`} repeatCount="indefinite" />

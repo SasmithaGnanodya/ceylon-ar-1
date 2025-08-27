@@ -38,6 +38,9 @@ export default function Header() {
           >
             Contact
           </SmoothLink>
+          <Link href="/screen-mirroring" className="text-lg text-muted-foreground hover:text-accent transition-colors duration-300 text-shadow">
+            Screen Mirroring
+          </Link>
         </nav>
       </div>
     </header>
